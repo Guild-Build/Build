@@ -1,0 +1,12 @@
+{
+  "name": "long-running-seat",
+  "version": "0.1.0",
+  "description": "Keep long Claude Code sessions focused with lean starts, file-based errands, handoffs and a reviewed door for production commands.",
+  "author": {
+    "name": "GuildBuild",
+    "url": "https://buildguild.gg"
+  },
+  "repository": "https://github.com/Guild-Build/Build",
+  "license": "Apache-2.0",
+  "keywords": ["context", "handoff", "production"]
+}

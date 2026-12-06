@@ -1,0 +1,23 @@
+{
+  "slug": "ccusage",
+  "type": "tool",
+  "name": "ccusage",
+  "summary": "Reads local Claude Code usage logs to cross-check reported token counts.",
+  "status": "available",
+  "author": "ccusage",
+  "license": "MIT",
+  "branches": [
+    "claude-code"
+  ],
+  "tags": [
+    "cost",
+    "tokens"
+  ],
+  "category": "reference",
+  "source": {
+    "kind": "github",
+    "url": "https://github.com/ccusage/ccusage"
+  },
+  "version": "20.1.2",
+  "install": "npx ccusage@20.1.2"
+}
