@@ -1,0 +1,23 @@
+{
+  "slug": "errand-seat",
+  "type": "agent",
+  "name": "Errand Seat",
+  "summary": "A Haiku helper that takes an errand by file, keeps its full output beside the letter and returns a one-line result.",
+  "status": "available",
+  "author": "GuildBuild",
+  "license": "Apache-2.0",
+  "branches": [
+    "claude-code"
+  ],
+  "tags": [
+    "context",
+    "handoff"
+  ],
+  "category": "delivery",
+  "source": {
+    "kind": "site",
+    "url": "https://buildguild.gg/builds/long-running-seat/"
+  },
+  "bundle": "long-running-seat",
+  "lineage": "Adapted from an internal GuildBuild tool."
+}

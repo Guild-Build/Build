@@ -1,0 +1,51 @@
+{
+  "slug": "long-running-seat",
+  "name": "Long-Running Seat",
+  "version": "0.1.0",
+  "category": "cost",
+  "summary": "Keep a long Claude Code session focused. Start lean, send lengthy errands to a helper by file, leave a handoff and ask before running production commands outside the reviewed door.",
+  "license": "Apache-2.0",
+  "branches": [
+    "claude-code"
+  ],
+  "modules": [
+    "playbook/lean-start-playbook",
+    "skill/context-budget",
+    "skill/handoff-note",
+    "agent/errand-seat",
+    "hook/one-reviewed-door"
+  ],
+  "agentProfiles": [
+    {
+      "role": "main seat",
+      "model": "claude-sonnet-5-5",
+      "effort": "default",
+      "tools": "Project tools",
+      "limits": "Delegates local errands by letter and uses the project’s reviewed production command."
+    },
+    {
+      "role": "errand seat",
+      "model": "haiku",
+      "effort": "default",
+      "tools": "Read, Bash",
+      "limits": "Local errands only. Its instructions forbid pushes, merges and settings changes."
+    }
+  ],
+  "kind": "guild",
+  "author": "GuildBuild",
+  "bundle": "long-running-seat",
+  "trial": null,
+  "tags": [
+    "context",
+    "handoff",
+    "production"
+  ],
+  "published": "2026-12-06",
+  "updated": "2026-12-06",
+  "changelog": [
+    {
+      "date": "2026-12-06",
+      "note": "First release with shared lean-start and handoff habits, the errand seat and the reviewed-door hook."
+    }
+  ]
+}
