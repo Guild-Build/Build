@@ -1,0 +1,23 @@
+{
+  "slug": "one-reviewed-door",
+  "type": "hook",
+  "name": "One Reviewed Door",
+  "summary": "Asks for confirmation when a shell command matches a project's production list outside its reviewed command.",
+  "status": "available",
+  "author": "GuildBuild",
+  "license": "Apache-2.0",
+  "branches": [
+    "claude-code"
+  ],
+  "tags": [
+    "hooks",
+    "production"
+  ],
+  "category": "delivery",
+  "source": {
+    "kind": "site",
+    "url": "https://buildguild.gg/builds/long-running-seat/"
+  },
+  "bundle": "long-running-seat",
+  "lineage": "Adapted from an internal GuildBuild tool."
+}
