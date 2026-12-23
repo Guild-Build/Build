@@ -21,7 +21,7 @@ Turn real work from this session — a benchmark, hook experiment, BuildGuild tr
 
 1. **Gather real session evidence (never invent numbers):**
    - Review what was actually tested or changed in this session (commands run, pass/fail counts, latency/token deltas, files/modules touched).
-   - If the user ran a BuildGuild trial (`node cli/buildguild.mjs test ...`), locate the `evidence-*.json` file so `--from-evidence` can attach exact measured metrics and `[[build:...]]` / `[[trial:...]]` refs automatically.
+   - If the user ran a BuildGuild trial (`node cli/buildguild.mjs test <build> --trial <trial> --model <model>`), locate the `evidence-*.json` file so `--from-evidence` can attach exact measured metrics and `[[build:...]]` / `[[trial:...]]` refs automatically.
    - Identify any BuildGuild catalog records cited (`build:<slug>`, `trial:<slug>`, `module:<type>/<slug>`, `season:<slug>`).
 
 2. **Draft in BuildGuild's measured structure:**
