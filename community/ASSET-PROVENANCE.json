@@ -1,0 +1,169 @@
+{
+  "source": "Guild-Build/buildguild main (commit 4cb2fdf)",
+  "authority": "Synced from buildguild main for Guild-Build/Build community module",
+  "assets": [
+    {
+      "path": "public/assets/css/site.css",
+      "source": "site/static/assets/css/site.css",
+      "kind": "exact-local-copy",
+      "bytes": 67144,
+      "sha256": "4db3b0b297b41adf9ae47320aad2634ec165e7ca021804183376264e262788a6"
+    },
+    {
+      "path": "public/assets/js/theme.js",
+      "source": "site/static/assets/js/theme.js",
+      "kind": "exact-local-copy",
+      "bytes": 356,
+      "sha256": "98cfe8adc448dd87de28f47cca4faea8490a4578b72c6fe844c7e89a3a500ca8"
+    },
+    {
+      "path": "public/assets/brand/bg-crest.svg",
+      "source": "site/static/assets/brand/bg-crest.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8607,
+      "sha256": "24ec3176976fafab99843ca7a2eebb840fd594f5c561f8257a36d22f118b2433"
+    },
+    {
+      "path": "public/assets/brand/crest/bg-crest-light.svg",
+      "source": "site/static/assets/brand/crest/bg-crest-light.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8607,
+      "sha256": "9b14243e00259fb3e0f2c457bbb689c9638390c45dbb960cac0f246a693aa258"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-alchemist.svg",
+      "source": "site/static/assets/brand/runes/rune-alchemist.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8124,
+      "sha256": "b9f38b48bc78401d9015f92c1dd366d68f5f8eff9a81dbce1a482f0eb8f3735f"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-anvil.svg",
+      "source": "site/static/assets/brand/runes/rune-anvil.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8011,
+      "sha256": "f6b85c78932aaa047e16a1364809195fd5df874b9f2527499eed7c2a664bc861"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-artificer.svg",
+      "source": "site/static/assets/brand/runes/rune-artificer.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8344,
+      "sha256": "61bca73b6ce558bb558602c387bfd9b90936dd69cec66506e01281b74566432f"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-assayer.svg",
+      "source": "site/static/assets/brand/runes/rune-assayer.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8141,
+      "sha256": "32f8390081e24baaaed4e86eea0cb41974bf0eea2ebb7965f64c2ab5be4eb14c"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-book.svg",
+      "source": "site/static/assets/brand/runes/rune-book.svg",
+      "kind": "exact-local-copy",
+      "bytes": 7997,
+      "sha256": "3f6f9e698b95987cedc2ffba0b1f5e77731e343c9a74420c5b1562ac122a057c"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-engraver.svg",
+      "source": "site/static/assets/brand/runes/rune-engraver.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8031,
+      "sha256": "747e68e1c2007775905f2b3ab63f7e7145c4473545f59592a15d1fea3e17c860"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-flamekeeper.svg",
+      "source": "site/static/assets/brand/runes/rune-flamekeeper.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8102,
+      "sha256": "d119fd7c070cacd133c789a9a3ccba72084fdf78c855c4cfec59f1bde6f0aa3a"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-lens.svg",
+      "source": "site/static/assets/brand/runes/rune-lens.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8010,
+      "sha256": "40bda2a06dde0b86d8545772f01bdd71e5921ae56623577aa29c2972d50aa95a"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-party.svg",
+      "source": "site/static/assets/brand/runes/rune-party.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8180,
+      "sha256": "a8153b8cfc9f5d222dad4ee44aa049b338a28a4d2306ae5c61d920bd210c1631"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-quartermaster.svg",
+      "source": "site/static/assets/brand/runes/rune-quartermaster.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8046,
+      "sha256": "e83fac0e8690c6a898835477fc878ecd4c1291aca4077bf51cf613889dc864b6"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-smith.svg",
+      "source": "site/static/assets/brand/runes/rune-smith.svg",
+      "kind": "exact-local-copy",
+      "bytes": 8081,
+      "sha256": "4d052ab7347b25afc2ee5184f7aad1f817c859595ee043234c3d71819ce5f9e0"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-spark.svg",
+      "source": "site/static/assets/brand/runes/rune-spark.svg",
+      "kind": "exact-local-copy",
+      "bytes": 7944,
+      "sha256": "f44b5e15ac3881e00f1bb163557e2c8585dbf495674ec562e5eb61ee2e42c645"
+    },
+    {
+      "path": "public/assets/brand/runes/rune-warden.svg",
+      "source": "site/static/assets/brand/runes/rune-warden.svg",
+      "kind": "exact-local-copy",
+      "bytes": 7992,
+      "sha256": "c2b9cf9c8ac5a474984b6ad20f9c5a2cb550249166071d0669048c948d337f6f"
+    },
+    {
+      "path": "public/assets/fonts/archivo-latin.woff2",
+      "source": "site/static/assets/fonts/archivo-latin.woff2",
+      "kind": "exact-local-copy",
+      "bytes": 34940,
+      "sha256": "7150c0ec5ad356453013d11affec1fbab95de0dd2dcecb043b4f1cb7f87c4ba4"
+    },
+    {
+      "path": "public/assets/fonts/jetbrains-mono-500.woff2",
+      "source": "site/static/assets/fonts/jetbrains-mono-500.woff2",
+      "kind": "exact-local-copy",
+      "bytes": 21832,
+      "sha256": "cb182feeed4d798ff6961d3c79f7026279448fca0676438aaecb21f3fc39553a"
+    },
+    {
+      "path": "public/assets/fonts/jetbrains-mono-600.woff2",
+      "source": "site/static/assets/fonts/jetbrains-mono-600.woff2",
+      "kind": "exact-local-copy",
+      "bytes": 21860,
+      "sha256": "400c6bfda18d5d14acad1c15d6dcb9f8e13c015e7286317e0b9a482539bef147"
+    },
+    {
+      "path": "public/assets/js/site-controls.js",
+      "source": "site/static/assets/js/site.js",
+      "kind": "isolated-menu-theme-dialog-chronicle-keys-progress-and-code-copy",
+      "sourceSHA256": "5b0f3036fee931cf1fdca678fa8cd80b406b227d7a32713d4e39cb79c296b4c8",
+      "bytes": 7115,
+      "sha256": "1163f9c7e4c953f062a168d2d582d681e7acd0f46bac5bcf0ba5091562275b0a"
+    }
+  ],
+  "sourceRecords": [
+    {
+      "path": "site/render.mjs",
+      "sha256": "3b6997a0309b52983a52c009290ad9b872d9b80c0f02aaeed7c98ff2e1239e5d"
+    },
+    {
+      "path": "site/static/assets/js/site.js",
+      "sha256": "5b0f3036fee931cf1fdca678fa8cd80b406b227d7a32713d4e39cb79c296b4c8"
+    }
+  ],
+  "notes": [
+    "Stylesheet, fonts, prepaint theme script, crest pair, and referenced rune SVGs copied byte-for-byte from buildguild main (4cb2fdf).",
+    "site-controls.js extracts menu toggle, Night/Day theme switch, keyboard shortcut dialog (T/?/J/K/Enter///N), reading progress & TOC highlight, and accessible code-block Copy buttons without root-site API or class-board dependencies.",
+    "All community static assets are served under the collision-free /blog/assets/* prefix via lib/static-assets.mjs."
+  ]
+}

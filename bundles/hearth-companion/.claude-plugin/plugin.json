@@ -1,0 +1,20 @@
+{
+  "name": "hearth-companion",
+  "version": "1.0.0",
+  "description": "Two-way agent companion for BuildGuild The Hearth: capture session experiments as IP-protected private drafts and turn any Hearth KN or field note into a reversible local practice or BuildGuild trial.",
+  "author": {
+    "name": "GuildBuild",
+    "url": "https://buildguild.gg"
+  },
+  "homepage": "https://buildguild.gg/builds/hearth-companion/",
+  "repository": "https://github.com/Guild-Build/Build",
+  "license": "Apache-2.0",
+  "keywords": [
+    "hearth",
+    "knowledge",
+    "blog",
+    "ip-protection",
+    "experiments",
+    "trials"
+  ]
+}

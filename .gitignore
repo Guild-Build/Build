@@ -6,3 +6,6 @@ bundles/*/evals/results/
 
 # Private comparison directories (default naming suggested by the CLI guide).
 comparison-*/
+
+# Local runtime state, SQLite/PostgreSQL data, generated secrets and CI backups for community/.
+community/.local/

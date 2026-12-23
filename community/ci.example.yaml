@@ -1,0 +1,30 @@
+# Real PostgreSQL + PostgREST CI workflow recipe.
+# Pin third-party Actions to reviewed commit SHAs before activating in production CI.
+name: Community PostgreSQL checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  community-postgres:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: community
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Acquire pinned runtime images
+        run: |
+          docker pull postgres:17-alpine@sha256:b0f9560a2de083e2cc7382e75f808c7381a32852a7ec49117deedb300e552b24
+          docker pull postgrest/postgrest:v14.17@sha256:c9dc201e555f5d8e37e7f39cdd4df0229774996e213bfd7de8d10ac609030f2c
+      - name: Run full PostgreSQL + PostgREST CI suite
+        run: node scripts/ci.mjs --postgres
+      - name: Stop demo stack
+        if: always()
+        run: node scripts/demo.mjs stop --backend postgres
+# Never upload .local: it contains runtime secrets, sessions, DB and backup data.

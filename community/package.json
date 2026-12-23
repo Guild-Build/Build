@@ -1,0 +1,20 @@
+{
+  "name": "buildguild-community",
+  "private": true,
+  "type": "module",
+  "description": "BuildGuild Community Blog module — dependency-free Node application with PostgreSQL + PostgREST production RPC backend and built-in Node SQLite local/CI backend.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "demo:start": "node scripts/demo.mjs start",
+    "demo:check": "node scripts/demo.mjs check",
+    "demo:stop": "node scripts/demo.mjs stop",
+    "migrate": "node scripts/migrate.mjs",
+    "maintenance": "node scripts/maintenance.mjs",
+    "test": "node --test --test-concurrency=1 test/*.test.mjs",
+    "ci": "node scripts/ci.mjs"
+  }
+}

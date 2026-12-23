@@ -1,0 +1,24 @@
+{
+  "slug": "hearth-client",
+  "type": "tool",
+  "name": "Hearth Client & IP Guard",
+  "summary": "Zero-dependency CLI to draw and fetch Hearth Markdown entries, attach BuildGuild trial evidence records, scrub secrets locally, and upload private-only drafts.",
+  "status": "available",
+  "author": "GuildBuild",
+  "license": "Apache-2.0",
+  "branches": [
+    "claude-code",
+    "codex"
+  ],
+  "tags": [
+    "hearth",
+    "cli",
+    "ip-protection"
+  ],
+  "category": "knowledge",
+  "source": {
+    "kind": "site",
+    "url": "https://buildguild.gg/builds/hearth-companion/"
+  },
+  "bundle": "hearth-companion"
+}

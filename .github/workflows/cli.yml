@@ -15,8 +15,13 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '22'
-      - name: Check CLI syntax
+      - name: Check CLI & plugin syntax
         run: |
-          for file in cli/*.mjs; do node --check "$file"; done
+          for file in cli/*.mjs bundles/hearth-companion/scripts/*.mjs; do node --check "$file"; done
+      - name: Check Community Blog syntax
+        run: |
+          for file in community/*.mjs community/lib/*.mjs community/scripts/*.mjs community/public/*.mjs community/test/*.mjs; do node --check "$file"; done
       - name: Test without model access
         run: node --test tests/*.test.mjs
+      - name: Test Community Blog (zero-Docker SQLite)
+        run: node --test --test-concurrency=1 community/test/*.test.mjs

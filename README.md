@@ -8,6 +8,7 @@ deterministic graders. An evidence record is one run of a build on a trial.
 | Path | What it holds |
 |---|---|
 | `cli/` | The `buildguild` CLI (`buildguild.mjs`, Node 22 or later, no dependencies) and the build manifest rules it checks (`manifest.mjs`). It becomes the npm package `buildguild` once that is published. |
+| `community/` | The BuildGuild Community Blog application (`/blog`), zero-dependency Node server with closed-RPC PostgreSQL + PostgREST production storage and built-in Node SQLite local/CI mode. See [`community/DESIGN.md`](community/DESIGN.md) and [`community/README.md`](community/README.md). |
 | `bundles/<slug>/` | The guild's builds as Claude Code plugin folders, each with a `buildguild.json` manifest. |
 | `content/builds/` | One record per build. |
 | `content/trials/` | One record per trial, with its cases under `content/trials/<slug>/cases/`. |
@@ -44,6 +45,26 @@ to the reviewed plan's hash. Running that command later incurs model usage and
 produces a private HTML result and JSON record, preserving errors and missing
 attempts. It never submits to the public leaderboard. See the CLI guide for runner
 trust, provider processing, budget limits and acceptance rules.
+
+## Community Blog (`community/`)
+
+The `community/` directory contains the finalized, zero-dependency Community Blog module (`/blog`) that
+[buildguild.gg](https://buildguild.gg/) mounts under the collision-free `/blog/*` prefix. It supports articles (with
+editorial review and scheduled publication), questions and accepted answers, discussions, threaded replies, voting,
+author and tag subscriptions, Atom/RSS/JSON feeds, XML sitemap, self-service data export, and confirmed account
+deletion.
+
+Run it locally with zero Docker (native Node SQLite) from `community/`:
+
+```sh
+cd community
+node scripts/demo.mjs start
+node scripts/ci.mjs
+node scripts/demo.mjs stop
+```
+
+See [`community/DESIGN.md`](community/DESIGN.md) for the architecture specification and
+[`community/DEPLOYMENT.md`](community/DEPLOYMENT.md) for PostgreSQL 17 + PostgREST 14 production deployment.
 
 ## How a build or a trial gets in
 
