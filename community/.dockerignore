@@ -1,0 +1,7 @@
+.local
+.git
+test
+*.md
+compose*.yaml
+ci.example.yaml
+.env*

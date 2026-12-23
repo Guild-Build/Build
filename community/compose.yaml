@@ -1,0 +1,29 @@
+name: buildguild-community
+services:
+  db:
+    image: postgres:17-alpine@sha256:b0f9560a2de083e2cc7382e75f808c7381a32852a7ec49117deedb300e552b24
+    pull_policy: never
+    environment:
+      POSTGRES_DB: community
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?generated local password required}
+    volumes:
+      - ./.local/pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U postgres -d community"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  api:
+    image: postgrest/postgrest:v14.17@sha256:c9dc201e555f5d8e37e7f39cdd4df0229774996e213bfd7de8d10ac609030f2c
+    pull_policy: never
+    environment:
+      PGRST_DB_URI: postgres://authenticator:${API_PASSWORD:?required}@db:5432/community
+      PGRST_DB_SCHEMAS: api
+      PGRST_DB_ANON_ROLE: bg_public
+      PGRST_JWT_SECRET: ${JWT_SECRET:?required}
+      PGRST_DB_MAX_ROWS: 50
+    ports:
+      - 127.0.0.1:55841:3000
+    depends_on:
+      db:
+        condition: service_healthy

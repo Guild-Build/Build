@@ -1,0 +1,5 @@
+.local/
+*.log
+*.sql.bak
+*.sqlite-shm
+*.sqlite-wal

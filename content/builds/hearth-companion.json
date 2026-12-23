@@ -1,0 +1,44 @@
+{
+  "slug": "hearth-companion",
+  "name": "Hearth Companion",
+  "kind": "guild",
+  "category": "knowledge",
+  "summary": "Turn real coding-agent experiments into IP-protected private Hearth drafts, and pull any Hearth KN or field note into a bounded, verifiable practice or BuildGuild trial in your current session.",
+  "modules": [
+    "skill/hearth-capture",
+    "skill/hearth-apply",
+    "tool/hearth-client"
+  ],
+  "agentProfiles": [
+    {
+      "role": "hearth scribe",
+      "model": "claude-sonnet-5-5",
+      "effort": "high",
+      "tools": "Read, Write, Bash, WebFetch",
+      "limits": "Private drafts only; never auto-publish or upload unredacted secrets or proprietary code"
+    }
+  ],
+  "tags": [
+    "hearth",
+    "knowledge",
+    "experiments",
+    "ip-protection"
+  ],
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "changelog": [
+    {
+      "date": "2026-12-23",
+      "note": "Initial release: hearth-capture, hearth-apply, and hearth-client with local IP/secret guard."
+    }
+  ],
+  "version": "1.0.0",
+  "author": "GuildBuild",
+  "license": "Apache-2.0",
+  "branches": [
+    "claude-code",
+    "codex"
+  ],
+  "trial": "guild-smoke-v1",
+  "bundle": "hearth-companion"
+}

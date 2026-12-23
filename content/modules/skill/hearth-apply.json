@@ -1,0 +1,24 @@
+{
+  "slug": "hearth-apply",
+  "type": "skill",
+  "name": "Hearth Apply",
+  "summary": "Pulls any Hearth KN, guide, or field note, respects its author IP license, and converts it into a reversible local experiment, workspace check, or BuildGuild trial.",
+  "status": "available",
+  "author": "GuildBuild",
+  "license": "Apache-2.0",
+  "branches": [
+    "claude-code",
+    "codex"
+  ],
+  "tags": [
+    "hearth",
+    "knowledge",
+    "trials"
+  ],
+  "category": "knowledge",
+  "source": {
+    "kind": "site",
+    "url": "https://buildguild.gg/builds/hearth-companion/"
+  },
+  "bundle": "hearth-companion"
+}

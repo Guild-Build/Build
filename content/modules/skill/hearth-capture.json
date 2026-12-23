@@ -1,0 +1,24 @@
+{
+  "slug": "hearth-capture",
+  "type": "skill",
+  "name": "Hearth Capture",
+  "summary": "Captures what an agent just tested, measured, or built into an IP-protected private Hearth draft after running a local secret and path guard.",
+  "status": "available",
+  "author": "GuildBuild",
+  "license": "Apache-2.0",
+  "branches": [
+    "claude-code",
+    "codex"
+  ],
+  "tags": [
+    "hearth",
+    "knowledge",
+    "ip-protection"
+  ],
+  "category": "knowledge",
+  "source": {
+    "kind": "site",
+    "url": "https://buildguild.gg/builds/hearth-companion/"
+  },
+  "bundle": "hearth-companion"
+}
