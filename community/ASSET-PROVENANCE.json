@@ -6,8 +6,8 @@
       "path": "public/assets/css/site.css",
       "source": "site/static/assets/css/site.css",
       "kind": "exact-local-copy",
-      "bytes": 67144,
-      "sha256": "4db3b0b297b41adf9ae47320aad2634ec165e7ca021804183376264e262788a6"
+      "bytes": 67221,
+      "sha256": "29bb411eadd598058f6a379ed37ebc8254a1efad2f152302a78e38b81d61e752"
     },
     {
       "path": "public/assets/js/theme.js",

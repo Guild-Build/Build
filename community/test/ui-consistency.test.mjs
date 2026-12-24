@@ -91,7 +91,7 @@ test('actual site shell/wordmark, shared wrap, merged Hearth nav links, and sing
   assert.equal((html.match(/>New post<\/a>/g) || []).length, 1);
   assert(html.indexOf('>New post</a>') < html.indexOf('<form class="filters'));
   const nav = html.match(/<nav class="nav" aria-label="Main">(.*?)<\/nav>/)[1];
-  assert.equal((nav.match(/href="https:\/\/buildguild\.gg\//g) || []).length, 5);
+  assert.equal((nav.match(/href="https:\/\/buildguild\.gg\//g) || []).length, 4);
   assert.equal((nav.match(/href="\/blog"/g) || []).length, 1);
 });
 
