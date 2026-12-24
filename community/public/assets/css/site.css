@@ -80,15 +80,15 @@ pre code{background:none;padding:0;font-size:inherit}
 
 /* header */
 .site-header{position:sticky;top:0;z-index:30;background:var(--header-bg);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:2px solid var(--divider)}
-.site-header .wrap{display:flex;align-items:center;gap:12px 20px;padding-top:12px;padding-bottom:12px}
+.site-header .wrap{display:flex;align-items:center;gap:12px 16px;padding-top:12px;padding-bottom:12px}
 .brand{display:flex;align-items:center;gap:8px;color:var(--text);font:800 20px/1 var(--font);letter-spacing:-.02em;flex:none}
 .brand:hover{color:var(--text)}
 .brand img{height:30px;width:auto}
 .crest-day{display:none!important}
 :root[data-theme="day"] .crest-night{display:none!important}
 :root[data-theme="day"] .crest-day{display:block!important}
-.site-menu{display:flex;align-items:center;gap:12px 18px;flex:1 1 auto;justify-content:flex-end;min-width:0}
-.nav{display:flex;align-items:center;gap:4px 18px;justify-content:flex-end;font-size:14px;flex:0 1 auto;min-width:0}
+.site-menu{display:flex;align-items:center;gap:12px 16px;flex:1 1 auto;justify-content:flex-end;min-width:0}
+.nav{display:flex;align-items:center;gap:4px 14px;justify-content:flex-end;font-size:14px;flex:0 1 auto;min-width:0}
 .nav a{color:var(--text);font-weight:600;white-space:nowrap}
 .nav a span{font-weight:400;color:var(--muted)}
 .nav a:hover,.nav a[aria-current="page"]{color:var(--accent)}
@@ -99,7 +99,7 @@ pre code{background:none;padding:0;font-size:inherit}
 .theme-switch button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
 .theme-switch button:not([aria-pressed="true"]):hover{background:color-mix(in srgb,var(--text) 7%,transparent)}
 .site-header .btn{white-space:nowrap}
-.header-tools [data-signin]{display:inline-block;max-width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:middle;min-width:0}
+.header-tools [data-signin]{display:inline-block;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:middle;min-width:0}
 .btn-key{min-width:36px;justify-content:center;flex:none}
 .nav-toggle{display:none}
 /* One row with Downloads needs about 1350px with the gutters; below that the places and tools fold into the menu. */
