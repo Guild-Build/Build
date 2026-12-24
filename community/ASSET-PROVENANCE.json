@@ -1,13 +1,13 @@
 {
-  "source": "Guild-Build/buildguild main (commit 4cb2fdf)",
-  "authority": "Synced from buildguild main for Guild-Build/Build community module",
+  "source": "Guild-Build/buildguild (base assets 4cb2fdf; site.css synced with PR #82)",
+  "authority": "Synced from buildguild for Guild-Build/Build community module",
   "assets": [
     {
       "path": "public/assets/css/site.css",
       "source": "site/static/assets/css/site.css",
       "kind": "exact-local-copy",
       "bytes": 67221,
-      "sha256": "29bb411eadd598058f6a379ed37ebc8254a1efad2f152302a78e38b81d61e752"
+      "sha256": "000339e8f0028529e77e8d8efbb85cb255a42bcdd87c6c7bbc291f4d14bb357a"
     },
     {
       "path": "public/assets/js/theme.js",
@@ -162,7 +162,7 @@
     }
   ],
   "notes": [
-    "Stylesheet, fonts, prepaint theme script, crest pair, and referenced rune SVGs copied byte-for-byte from buildguild main (4cb2fdf).",
+    "Fonts, prepaint theme script, crest pair, and referenced rune SVGs copied byte-for-byte from buildguild main (4cb2fdf); site.css synced byte-for-byte with buildguild PR #82 (sha256 000339e8f0028529e77e8d8efbb85cb255a42bcdd87c6c7bbc291f4d14bb357a).",
     "site-controls.js extracts menu toggle, Night/Day theme switch, keyboard shortcut dialog (T/?/J/K/Enter///N), reading progress & TOC highlight, and accessible code-block Copy buttons without root-site API or class-board dependencies.",
     "All community static assets are served under the collision-free /blog/assets/* prefix via lib/static-assets.mjs."
   ]
